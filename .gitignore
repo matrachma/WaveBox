@@ -1,0 +1,11 @@
+web/dist/
+cmd/wavebox/webdist/assets/
+*.db
+.cache/
+node_modules/
+dist/
+/wavebox
+wavebox.db*
+cmd/wavebox/webdist/*
+!cmd/wavebox/webdist/index.html
+*.tsbuildinfo
