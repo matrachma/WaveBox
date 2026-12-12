@@ -1,0 +1,21 @@
+# Build output
+/bin/
+/wavebox
+/dist/
+
+# Frontend
+web/node_modules/
+web/dist/*
+!web/dist/.gitkeep
+web/*.tsbuildinfo
+
+# Local data
+*.db
+*.db-wal
+*.db-shm
+.wavebox/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
